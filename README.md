@@ -29,7 +29,7 @@ Software gives the board its job. Load different firmware and the same board bec
 
 ## Work with your other tools
 
-Some jobs don't need a new screen, just more from a machine you already own. These tools need no board. Mostly that machine is a printer: a label printer for the things around your bench, and a 3D printer whose filament you can keep count of. One is a touch display beside your Mac. Plus a record of what's in each box and a set of tool icons the others share.
+Some jobs don't need a new screen, just more from a machine you already own. These tools need no board. Mostly that machine is a printer: a label printer for the things around your bench, and a 3D printer whose filament you can keep count of. One is a touch display beside your Mac. Two are for reviewing drawing sets, on your own or with Claude. Plus a record of what's in each box and a set of tool icons the others share.
 
 | Tool | What it does | Status |
 | --- | --- | --- |
@@ -42,6 +42,8 @@ Some jobs don't need a new screen, just more from a machine you already own. The
 | [Filament Ctrl](https://woodwerd.github.io/filament-ctrl/) | Filament on your shelf and which spools are in your Bambu Lab printer, kept in your own private repo and fed by your own Claude. [Source](https://github.com/WOODWERD/filament-ctrl) | Public beta |
 | [Icon Ctrl](https://woodwerd.github.io/icon-ctrl/) | Icons for tools and shop things, drawn to read on a label. The other tools use them. [Source](https://github.com/WOODWERD/icon-ctrl) | Public beta |
 | [Corsair Ctrl](https://woodwerd.github.io/corsair-ctrl/) | A touch panel for the Corsair XENEON EDGE beside a Mac: Claude Code sessions, app switching, media, everyday keys and Wispr Flow voice. Mac only. [Source](https://github.com/WOODWERD/corsair-ctrl) | Beta |
+| [Redline Ctrl](https://woodwerd.github.io/REDLINE/) | Mark up a PDF drawing set in your browser: clouds, callouts, measures and stamps for UI, product and architectural work. Download it or send it back; nothing is uploaded. [Source](https://github.com/WOODWERD/REDLINE) | Public beta |
+| [WOODWERD Loop](https://woodwerd.github.io/REDLINE/loop/) | Redline Ctrl run inside your own Claude account as a review cycle: submit your markups, Claude replies under each one, then draws the next revision. [Source](https://github.com/WOODWERD/REDLINE/tree/main/loop) | Public beta |
 
 ## Tools for everyday life
 
