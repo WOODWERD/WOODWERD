@@ -25,7 +25,7 @@ Software gives the board its job. Load different firmware and the same board bec
 | [ESP Ctrl](https://woodwerd.github.io/esp-ctrl/) | Flash firmware and watch the serial log in your browser. [Source](https://github.com/WOODWERD/esp-ctrl) | Stable |
 | [Flow Ctrl](https://woodwerd.github.io/cyd-flow-ctrl/) | Dictation remote for Wispr Flow. [Source](https://github.com/WOODWERD/cyd-flow-ctrl) | Released |
 | [Media Ctrl](https://woodwerd.github.io/cyd-media-ctrl/) | Media remote for iPad, iPhone, Mac and Windows. [Source](https://github.com/WOODWERD/cyd-media-ctrl) | Beta |
-| Claude Ctrl | Push-to-talk remote for Claude's voice input | In progress |
+| [Claude Ctrl](https://github.com/WOODWERD/cyd-flow-ctrl/releases/tag/claude-ctrl-x0.1.2) | Push-to-talk remote for Claude's voice input, for Mac and PC. Unofficial. [Source](https://github.com/WOODWERD/cyd-flow-ctrl/blob/main/src/claude_ctrl.cpp) | Beta |
 
 ## Work with your other tools
 
