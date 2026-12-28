@@ -38,6 +38,8 @@ So everything can find its way back.
 
 Bins and parts, without learning CAD.
 
+Start here: [how to make a Gridfinity bin from a photo of your tool](https://woodwerd.github.io/photo-to-gridfinity-bin.html).
+
 - **[Trace Ctrl](https://woodwerd.github.io/trace-ctrl/)**: a photo of a tool in, a true-size outline out.
 - **[Grid Ctrl](https://woodwerd.github.io/grid-ctrl/)**: Gridfinity bins shaped to your tools. It opens what you trace in Trace Ctrl.
 - **[Tool Profiles](https://woodwerd.github.io/tool-profiles/)**: a shared library of tool profiles, traced by the people who own the tools. Find yours and make a bin, or add one.
