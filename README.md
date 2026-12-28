@@ -40,6 +40,7 @@ Bins and parts, without learning CAD.
 
 - **[Trace Ctrl](https://woodwerd.github.io/trace-ctrl/)**: a photo of a tool in, a true-size outline out.
 - **[Grid Ctrl](https://woodwerd.github.io/grid-ctrl/)**: Gridfinity bins shaped to your tools. It opens what you trace in Trace Ctrl.
+- **[Tool Profiles](https://woodwerd.github.io/tool-profiles/)**: a shared library of tool profiles, traced by the people who own the tools. Find yours and make a bin, or add one.
 - **[Support-free library](https://woodwerd.github.io/SupportFree-know/)**: 19 ways to design a 3D print that needs no supports.
 
 ## Review it
@@ -69,7 +70,7 @@ What to do next.
 ## Good to know
 
 - **How finished are they?** ESP Ctrl is stable. Flow Ctrl and Ctrl Case are released. Trace Ctrl and Grid Ctrl are early tests. The other tools are betas.
-- **Use the code.** Each tool has its own [repo](https://github.com/WOODWERD?tab=repositories). The tools are MIT licensed, except Trace Ctrl and Grid Ctrl, which are AGPL-3.0.
+- **Use the code.** Each tool has its own [repo](https://github.com/WOODWERD?tab=repositories). The tools are MIT licensed, except Trace Ctrl, Grid Ctrl and Tool Profiles, which are AGPL-3.0. The profiles themselves are CC BY-SA 4.0.
 - **Found a problem?** Open an issue on that tool's repo and say what you used it on.
 - **Watch along** on [the WOODWERD channel](https://www.youtube.com/@WOODWERD).
 
