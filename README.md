@@ -44,7 +44,6 @@ Start here: [how to make a Gridfinity bin from a photo of your tool](https://woo
 - **[Trace Ctrl](https://woodwerd.github.io/trace-ctrl/)**: a photo of a tool in, a true-size outline out.
 - **[Grid Ctrl](https://woodwerd.github.io/grid-ctrl/)**: Gridfinity bins shaped to your tools. It opens what you trace in Trace Ctrl.
 - **[Tool Profiles](https://woodwerd.github.io/tool-profiles/)**: a shared library of tool profiles, traced by the people who own the tools. Find yours and make a bin, or add one.
-- **[Support-free library](https://woodwerd.github.io/SupportFree-know/)**: 19 ways to design a 3D print that needs no supports.
 
 ## Review it
 
@@ -75,6 +74,7 @@ What to do next.
 Use the tools you own the right way.
 
 - **[Know Tools](https://woodwerd.github.io/know-tools/)**: how to use KNIPEX hand tools correctly, job by job, for people and AI agents. Independent, not from KNIPEX.
+- **[Know 3D Printing](https://woodwerd.github.io/know-3d-printing/)**: what works in a 3D print and how to design for it. The first topic is 19 ways to print without supports.
 
 ## Good to know
 
