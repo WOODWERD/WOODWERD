@@ -13,6 +13,7 @@ Free tools from a residential design studio in Austin, Texas. Most of them run i
 <a href="#review-it"><img src="assets/jobs/review.webp" width="49%" alt="Review it: a floor plan with a red cloud around the kitchen island"></a>
 <a href="#control-it"><img src="assets/jobs/control.webp" width="49%" alt="Control it: a small touch screen with a talk button"></a>
 <a href="#plan-it"><img src="assets/jobs/plan.webp" width="49%" alt="Plan it: a short list of things to do today"></a>
+<a href="#know-it"><img src="assets/jobs/know.webp" width="49%" alt="Know it: the end of a wire with a blue ferrule crimped onto it"></a>
 </p>
 
 ## Track it
@@ -69,10 +70,16 @@ What to do next.
 
 - **[Next Ctrl](https://woodwerd.github.io/next-ctrl/)**: today and tomorrow, typed in or said to Claude.
 
+## Know it
+
+Use the tools you own the right way.
+
+- **[Know Tools](https://woodwerd.github.io/know-tools/)**: how to use KNIPEX hand tools correctly, job by job, for people and AI agents. Independent, not from KNIPEX.
+
 ## Good to know
 
 - **How finished are they?** ESP Ctrl is stable. Flow Ctrl and Ctrl Case are released. Trace Ctrl and Grid Ctrl are early tests. The other tools are betas.
-- **Use the code.** Each tool has its own [repo](https://github.com/WOODWERD?tab=repositories). The tools are MIT licensed, except Trace Ctrl, Grid Ctrl and Tool Profiles, which are AGPL-3.0. The profiles themselves are CC BY-SA 4.0.
+- **Use the code.** Each tool has its own [repo](https://github.com/WOODWERD?tab=repositories). The tools are MIT licensed, except Trace Ctrl, Grid Ctrl, Tool Profiles and Know Tools, which are AGPL-3.0. The profiles, and the Know Tools guides and drawings, are CC BY-SA 4.0.
 - **Found a problem?** Open an issue on that tool's repo and say what you used it on.
 - **Watch along** on [the WOODWERD channel](https://www.youtube.com/@WOODWERD).
 
